@@ -1,0 +1,225 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "myfont";
+    src: url(../static/fonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+body {
+    font-family: "myfont";
+    background-color: #0c1014;
+}
+
+:root {
+    --width-login-buttons-inputs : 450px;
+    --border-button :20px;
+    --height-login-forgot-password-buttons : 40px;
+    --border-radius-login-forgot-buttons : 20px;
+    --height-facebook-create-accunt : 50px;
+    --image-width-height : 20px;
+    --text-color :  rgb(120, 119, 119);
+}
+
+.section-left-page {
+    background-color: #0c1014;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 65%;
+    gap: 50px;
+}
+
+.icon-insta-login img{
+    width: 80px;
+    height: 80px;
+    margin: 50px 0px 0px 50px;
+}
+
+.icon-insta-login {
+    display: flex;
+    left: 0px;
+    align-items: center;
+    width: 100%;
+}
+
+.promt-insta-login-left {
+    color: #f1f4f7;
+    font-size: 40px;
+    width: 50%;
+    text-align: center;
+}
+
+.image-login img{
+    width: 350px;
+    height: 300px;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+}
+
+.section-right-page {
+    /* background-color: 152127; */
+    background-color: #152127;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.promt-insta-login-right {
+    color: #d0d4d7;
+    margin-right: 40%;
+    margin-top: 20%;
+    font-size: 20px;
+}
+
+.login-input {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 10%;
+    gap: 20px;
+}
+
+.login-input input{
+    width: var(--width-login-buttons-inputs);
+    /* padding: ; */
+    height: 50px;
+    border: 1px solid #2e3e48;
+    border-radius: 15px;
+    padding-left: 20px;
+    background-color: #142127;
+    color: #e4f3ff;
+    font-size: 15px;
+}
+
+.login-input input:hover {
+    border: 2px solid #a8bcc9;
+}
+
+.login-button {
+    background-color: #0064e0;
+    width: var(--width-login-buttons-inputs);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    height: var(--height-login-forgot-password-buttons);
+    border-radius: var(--border-radius-login-forgot-buttons);
+}
+
+.login-button a{
+    text-decoration: none;
+    color: white;
+}
+
+.login-button:hover{
+    background-color: #1978ec;
+}
+
+.forgot-password-link {
+    /* border: 2px solid red; */
+    margin-top: 30px;
+    width: var(--width-login-buttons-inputs);
+    height: var(--height-login-forgot-password-buttons);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--border-radius-login-forgot-buttons);
+}
+
+.forgot-password-link a{
+    text-decoration: none;
+    color: white;
+}
+
+.forgot-password-link:hover {
+    background-color:rgba(45, 56, 61);
+}
+
+.login-button-facebook img{
+    width: var(--image-width-height);
+    height: var(--image-width-height);
+}
+
+.login-button-facebook {
+    width: var(--width-login-buttons-inputs);
+    height: var(--height-facebook-create-accunt);
+    border: 2px solid #3e4f5c;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 30px;
+    margin-top: 10px;
+}
+
+.login-button-facebook a{
+    text-decoration: none;
+    color: white;
+}
+
+/* .meta-icon */
+.meta-icon img{
+    width: var(--image-width-height);
+    height: var(--image-width-height);
+}
+
+.meta-icon {
+    width: var(--width-login-buttons-inputs);
+    height: var(--height-facebook-create-accunt);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.meta-icon p{
+    font-size: 20px;
+    color: white;
+}
+
+.line-foote-main {
+    width: 100%;
+    height: 1px;
+    background-color: rgb(94, 94, 94);
+}
+
+.footer {
+    background-color: #0c1014;
+}
+
+.footer-links {
+    /* text-align: center; */
+    font-size: 13px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.footer-links a{
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.meta-detail {
+    text-align: center;
+    color: var(--text-color);
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
